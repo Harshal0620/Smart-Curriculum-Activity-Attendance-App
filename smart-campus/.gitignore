@@ -1,0 +1,10 @@
+node_modules/
+**/node_modules/
+.env
+backend/.env
+frontend/.env
+frontend/dist/
+backend/coverage/
+frontend/.vite/
+.DS_Store
+Thumbs.db
